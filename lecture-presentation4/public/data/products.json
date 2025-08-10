@@ -1,0 +1,166 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Premium L-Shaped Sectional Sofa",
+      "category": "furniture",
+      "subcategory": "sofas-couches",
+      "price": 65000,
+      "originalPrice": 75000,
+      "discount": 13,
+      "image": "/placeholder.svg?height=300&width=300",
+      "images": [
+        "/placeholder.svg?height=400&width=400",
+        "/placeholder.svg?height=400&width=400",
+        "/placeholder.svg?height=400&width=400"
+      ],
+      "description": "Luxurious 7-seater L-shaped sectional sofa crafted with premium Italian leather and solid hardwood frame. Features removable cushions and ergonomic design.",
+      "rating": 4.6,
+      "reviews": 142,
+      "inStock": true,
+      "stockCount": 15,
+      "features": [
+        "Premium Italian leather upholstery",
+        "Solid hardwood frame construction",
+        "Removable and washable cushions",
+        "Ergonomic lumbar support",
+        "Anti-sag spring system"
+      ],
+      "specifications": {
+        "dimensions": {
+          "length": "320cm",
+          "width": "200cm",
+          "height": "90cm"
+        },
+        "weight": "85kg",
+        "material": "Italian Leather, Hardwood",
+        "warranty": "5 years"
+      },
+      "colors": ["Chocolate Brown", "Charcoal Grey", "Cream White"],
+      "brand": "LuxuryHome"
+    },
+    {
+      "id": 2,
+      "name": "Modern Glass Coffee Table",
+      "category": "furniture",
+      "subcategory": "tables",
+      "price": 18000,
+      "originalPrice": 22000,
+      "discount": 18,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "Elegant glass coffee table with chrome legs. Perfect centerpiece for modern living rooms with tempered glass top for safety.",
+      "rating": 4.3,
+      "reviews": 89,
+      "inStock": true,
+      "stockCount": 25,
+      "features": ["Tempered glass top", "Chrome steel legs", "Easy to clean surface", "Modern minimalist design"],
+      "specifications": {
+        "dimensions": {
+          "length": "120cm",
+          "width": "60cm",
+          "height": "45cm"
+        },
+        "weight": "25kg",
+        "material": "Tempered Glass, Chrome Steel"
+      },
+      "brand": "ModernLiving"
+    },
+    {
+      "id": 3,
+      "name": "Ergonomic Office Chair",
+      "category": "furniture",
+      "subcategory": "chairs-recliners",
+      "price": 25000,
+      "originalPrice": 30000,
+      "discount": 17,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "High-back ergonomic office chair with lumbar support, adjustable height, and premium mesh fabric for all-day comfort.",
+      "rating": 4.7,
+      "reviews": 156,
+      "inStock": true,
+      "stockCount": 30,
+      "features": [
+        "Ergonomic lumbar support",
+        "Adjustable height mechanism",
+        "Breathable mesh fabric",
+        "360-degree swivel",
+        "Smooth rolling casters"
+      ],
+      "specifications": {
+        "dimensions": {
+          "width": "65cm",
+          "depth": "65cm",
+          "height": "110-120cm"
+        },
+        "weight": "18kg",
+        "material": "Mesh Fabric, Steel Frame"
+      },
+      "colors": ["Black", "Grey", "Blue"],
+      "brand": "ErgoComfort"
+    },
+    {
+      "id": 4,
+      "name": "LED Pendant Light Fixture",
+      "category": "lighting",
+      "subcategory": "ceiling-lights",
+      "price": 12000,
+      "originalPrice": 15000,
+      "discount": 20,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "Modern LED pendant light with adjustable brightness and warm white lighting. Perfect for dining areas and kitchen islands.",
+      "rating": 4.4,
+      "reviews": 73,
+      "inStock": true,
+      "stockCount": 40,
+      "features": [
+        "Dimmable LED technology",
+        "Energy efficient design",
+        "Adjustable hanging height",
+        "Warm white light output",
+        "Long-lasting LED bulbs"
+      ],
+      "specifications": {
+        "dimensions": {
+          "diameter": "30cm",
+          "height": "25cm"
+        },
+        "wattage": "24W",
+        "lumens": "2400lm",
+        "colorTemperature": "3000K"
+      },
+      "brand": "LightCraft"
+    },
+    {
+      "id": 5,
+      "name": "Handwoven Persian Rug",
+      "category": "decor",
+      "subcategory": "rugs-carpets",
+      "price": 35000,
+      "originalPrice": 42000,
+      "discount": 17,
+      "image": "/placeholder.svg?height=300&width=300",
+      "description": "Authentic handwoven Persian rug with intricate patterns and rich colors. Made from premium wool for durability and comfort.",
+      "rating": 4.8,
+      "reviews": 45,
+      "inStock": true,
+      "stockCount": 8,
+      "features": [
+        "100% handwoven craftsmanship",
+        "Premium wool material",
+        "Traditional Persian patterns",
+        "Rich color palette",
+        "Durable construction"
+      ],
+      "specifications": {
+        "dimensions": {
+          "length": "200cm",
+          "width": "150cm"
+        },
+        "material": "100% Wool",
+        "origin": "Handcrafted"
+      },
+      "colors": ["Red & Gold", "Blue & Cream", "Green & Beige"],
+      "brand": "Heritage Rugs"
+    }
+  ]
+}

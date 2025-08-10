@@ -1,0 +1,86 @@
+{
+  "designers": [
+    {
+      "id": 1,
+      "name": "Priya Sharma",
+      "image": "/placeholder.svg?height=400&width=400",
+      "experience": "12 years",
+      "specialization": ["Contemporary", "Modern", "Minimalist", "Luxury"],
+      "rate": "₹4500/hour",
+      "rating": 4.9,
+      "reviewsCount": 67,
+      "location": "Mumbai, Maharashtra",
+      "contact": {
+        "email": "priya.sharma@homestyler.com",
+        "phone": "+91-9876543210",
+        "website": "www.priyasharmadesigns.com"
+      },
+      "portfolio": [1, 2, 5, 8, 12],
+      "completedProjects": 156,
+      "description": "Award-winning interior designer with over 12 years of experience in creating stunning contemporary and luxury interiors. Specialized in residential projects and known for innovative space planning.",
+      "services": [
+        "Complete home interior design",
+        "Space planning and layout",
+        "Furniture selection and procurement",
+        "Color consultation and schemes",
+        "Lighting design",
+        "Project management"
+      ],
+      "certifications": ["Certified Interior Designer (CID)", "LEED Green Associate", "Vastu Consultant Certification"],
+      "awards": ["Best Residential Design 2023 - Interior Design Awards", "Excellence in Contemporary Design 2022"],
+      "education": "Bachelor of Interior Design, NIFT Mumbai"
+    },
+    {
+      "id": 2,
+      "name": "Rajesh Kumar",
+      "image": "/placeholder.svg?height=400&width=400",
+      "experience": "8 years",
+      "specialization": ["Traditional", "Elegant", "Luxury", "Classic"],
+      "rate": "₹3200/hour",
+      "rating": 4.6,
+      "reviewsCount": 42,
+      "location": "Delhi, NCR",
+      "contact": {
+        "email": "rajesh.kumar@homestyler.com",
+        "phone": "+91-9876543211"
+      },
+      "portfolio": [3, 6, 9, 15],
+      "completedProjects": 89,
+      "description": "Specialist in traditional and luxury interior designs with a focus on Indian aesthetics combined with modern functionality. Expert in creating timeless elegant spaces.",
+      "services": [
+        "Traditional interior design",
+        "Luxury home styling",
+        "Antique furniture curation",
+        "Cultural design integration",
+        "Heritage home restoration"
+      ],
+      "certifications": ["Interior Design Certification", "Traditional Arts Specialist"]
+    },
+    {
+      "id": 3,
+      "name": "Sneha Patel",
+      "image": "/placeholder.svg?height=400&width=400",
+      "experience": "6 years",
+      "specialization": ["Modern", "Minimalist", "Scandinavian", "Eco-friendly"],
+      "rate": "₹2800/hour",
+      "rating": 4.7,
+      "reviewsCount": 38,
+      "location": "Bangalore, Karnataka",
+      "contact": {
+        "email": "sneha.patel@homestyler.com",
+        "phone": "+91-9876543212"
+      },
+      "portfolio": [4, 7, 11, 14],
+      "completedProjects": 72,
+      "description": "Young and innovative designer specializing in modern minimalist designs with sustainable materials. Known for creating functional yet beautiful spaces.",
+      "services": [
+        "Sustainable interior design",
+        "Minimalist space planning",
+        "Eco-friendly material selection",
+        "Small space optimization",
+        "Modern home styling"
+      ],
+      "certifications": ["Sustainable Design Certification", "Green Building Specialist"]
+    }
+  ]
+}

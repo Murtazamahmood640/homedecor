@@ -1,0 +1,134 @@
+{
+  "designs": [
+    {
+      "id": 1,
+      "title": "Contemporary Living Room Elegance",
+      "category": "living-room",
+      "style": "contemporary",
+      "images": [
+        "/placeholder.svg?height=400&width=600",
+        "/placeholder.svg?height=400&width=600",
+        "/placeholder.svg?height=400&width=600"
+      ],
+      "description": "A sophisticated contemporary living room featuring clean lines, neutral color palette, and premium materials. The space combines comfort with modern aesthetics, perfect for urban professionals.",
+      "cost": 125000,
+      "products": [1, 5, 12, 18, 25],
+      "rating": 4.7,
+      "reviews": 23,
+      "features": [
+        "Open floor plan design",
+        "Natural lighting optimization",
+        "Premium fabric upholstery",
+        "Smart storage solutions",
+        "Minimalist decor approach"
+      ],
+      "roomSize": "25x15 feet",
+      "completionTime": "3-4 weeks",
+      "designerCredit": "Priya Sharma"
+    },
+    {
+      "id": 2,
+      "title": "Modern Minimalist Kitchen",
+      "category": "kitchen",
+      "style": "modern",
+      "images": [
+        "/placeholder.svg?height=400&width=600",
+        "/placeholder.svg?height=400&width=600",
+        "/placeholder.svg?height=400&width=600"
+      ],
+      "description": "A sleek modern kitchen design with handleless cabinets, quartz countertops, and integrated appliances. Features a large island for cooking and entertaining.",
+      "cost": 180000,
+      "products": [45, 46, 47, 48, 49],
+      "rating": 4.9,
+      "reviews": 18,
+      "features": [
+        "Handleless cabinet design",
+        "Quartz countertops",
+        "Integrated appliances",
+        "Large cooking island",
+        "LED under-cabinet lighting"
+      ],
+      "roomSize": "20x12 feet",
+      "completionTime": "4-5 weeks",
+      "designerCredit": "Rajesh Kumar"
+    },
+    {
+      "id": 3,
+      "title": "Elegant Master Bedroom",
+      "category": "bedroom",
+      "style": "elegant",
+      "images": [
+        "/placeholder.svg?height=400&width=600",
+        "/placeholder.svg?height=400&width=600",
+        "/placeholder.svg?height=400&width=600"
+      ],
+      "description": "A luxurious master bedroom with rich textures, warm lighting, and sophisticated furniture. Perfect retreat for relaxation and comfort.",
+      "cost": 95000,
+      "products": [20, 21, 22, 23, 24],
+      "rating": 4.6,
+      "reviews": 31,
+      "features": [
+        "Luxury bedding ensemble",
+        "Custom wardrobe design",
+        "Ambient lighting system",
+        "Reading nook area",
+        "Premium carpet flooring"
+      ],
+      "roomSize": "18x14 feet",
+      "completionTime": "2-3 weeks",
+      "designerCredit": "Sneha Patel"
+    },
+    {
+      "id": 4,
+      "title": "Spa-Inspired Bathroom",
+      "category": "bathroom",
+      "style": "contemporary",
+      "images": [
+        "/placeholder.svg?height=400&width=600",
+        "/placeholder.svg?height=400&width=600",
+        "/placeholder.svg?height=400&width=600"
+      ],
+      "description": "A serene bathroom design inspired by luxury spas, featuring natural materials, clean lines, and premium fixtures for ultimate relaxation.",
+      "cost": 85000,
+      "products": [50, 51, 52, 53, 54],
+      "rating": 4.8,
+      "reviews": 15,
+      "features": [
+        "Rain shower system",
+        "Floating vanity design",
+        "Natural stone accents",
+        "Heated floor tiles",
+        "Smart mirror technology"
+      ],
+      "roomSize": "10x8 feet",
+      "completionTime": "3-4 weeks",
+      "designerCredit": "Arjun Singh"
+    },
+    {
+      "id": 5,
+      "title": "Traditional Indian Living Room",
+      "category": "living-room",
+      "style": "traditional",
+      "images": [
+        "/placeholder.svg?height=400&width=600",
+        "/placeholder.svg?height=400&width=600",
+        "/placeholder.svg?height=400&width=600"
+      ],
+      "description": "A warm and inviting traditional Indian living room featuring rich colors, ethnic patterns, and handcrafted furniture that celebrates cultural heritage.",
+      "cost": 110000,
+      "products": [6, 7, 8, 9, 10],
+      "rating": 4.5,
+      "reviews": 27,
+      "features": [
+        "Handcrafted wooden furniture",
+        "Traditional textile patterns",
+        "Brass decorative elements",
+        "Ethnic artwork display",
+        "Warm color palette"
+      ],
+      "roomSize": "22x16 feet",
+      "completionTime": "4-5 weeks",
+      "designerCredit": "Kavya Reddy"
+    }
+  ]
+}

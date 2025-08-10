@@ -1,0 +1,67 @@
+{
+  "productReviews": [
+    {
+      "id": 1,
+      "productId": 1,
+      "userName": "Amit Patel",
+      "rating": 5,
+      "title": "Excellent Quality and Comfort",
+      "comment": "This L-shaped sofa exceeded my expectations! The leather quality is premium and the comfort level is outstanding. Perfect for our living room.",
+      "date": "2024-01-15",
+      "helpful": 23,
+      "verified": true
+    },
+    {
+      "id": 2,
+      "productId": 1,
+      "userName": "Sneha Gupta",
+      "rating": 4,
+      "comment": "Good quality but delivery took longer than expected. Overall satisfied with the purchase.",
+      "date": "2024-01-10",
+      "helpful": 8,
+      "verified": true
+    },
+    {
+      "id": 3,
+      "productId": 2,
+      "userName": "Ravi Mehta",
+      "rating": 5,
+      "comment": "Beautiful coffee table! The glass top is thick and the chrome legs are very sturdy. Looks amazing in our living room.",
+      "date": "2024-01-20",
+      "helpful": 15,
+      "verified": true
+    }
+  ],
+  "designReviews": [
+    {
+      "id": 1,
+      "designId": 1,
+      "userName": "Sunita Agarwal",
+      "rating": 5,
+      "comment": "Used this design as inspiration for our home renovation. The contemporary style perfectly matches our taste!",
+      "date": "2024-01-20",
+      "helpful": 18
+    },
+    {
+      "id": 2,
+      "designId": 2,
+      "userName": "Kiran Sharma",
+      "rating": 5,
+      "comment": "Amazing kitchen design! We implemented a similar layout and it turned out beautiful.",
+      "date": "2024-01-18",
+      "helpful": 12
+    }
+  ],
+  "designerReviews": [
+    {
+      "id": 1,
+      "designerId": 1,
+      "userName": "Deepak Singh",
+      "rating": 5,
+      "comment": "Priya transformed our entire home beautifully. Her contemporary design sense is exceptional and she completed the project on time.",
+      "date": "2024-01-10",
+      "projectType": "Complete Home Interior",
+      "helpful": 25
+    }
+  ]
+}
